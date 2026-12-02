@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#181a1c">
+  <title>Tape Deck · YouTube to MP3</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <header><div class="brand"><i aria-hidden="true"></i>Tape Deck</div><span>Audio converter</span></header>
+  <main>
+    <section class="hero" aria-labelledby="heading">
+      <div><h1 id="heading">YouTube<br>to <em>MP3.</em></h1>
+        <p>Turn a video link into a downloadable audio track.</p></div>
+      <div class="cassette" aria-hidden="true">
+        <div class="label"><div class="lines"></div><div class="window"><i></i><b></b><i></i></div></div>
+        <div class="foot"><i></i><i></i></div>
+      </div>
+    </section>
+    <form id="converter">
+      <label for="url">YouTube link</label>
+      <input id="url" name="url" type="text" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="2048" placeholder="Paste a YouTube video URL" required>
+      <fieldset><legend>MP3 bitrate</legend>
+        <div class="options">
+          <label><input type="radio" name="bitrate" value="128"><span>128 kbps</span></label>
+          <label><input type="radio" name="bitrate" value="192" checked><span>192 kbps</span></label>
+          <label><input type="radio" name="bitrate" value="320"><span>320 kbps</span></label>
+        </div>
+      </fieldset>
+      <button type="submit">Convert to MP3</button>
+      <p id="status" role="status" aria-live="polite"></p>
+      <a id="download" hidden>Download MP3</a>
+    </form>
+    <footer>Single videos up to 30 minutes.</footer>
+  </main>
+</body>
+</html>
