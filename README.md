@@ -9,8 +9,10 @@ Install 64-bit Python 3.11 or newer. In PowerShell, open the repository folder a
 ~~~powershell
 py -3 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe app.py
+.\install-shortcut.ps1
 ~~~
+
+Double-click **Tape Deck** on your desktop. The shortcut opens your default browser and starts the converter in the background if needed. Keep the repository folder in place. For a terminal session instead, run the app with .\.venv\Scripts\python.exe app.py.
 
 ## Run on macOS or Linux
 
